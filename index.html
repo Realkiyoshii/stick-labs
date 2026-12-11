@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Stick Labs: controller tuning for Windows</title>
+    <meta name="description" content="Tune your controller's sticks, curves and buttons. Free Windows app, or change settings right in your browser." />
+    <meta name="theme-color" content="#050506" />
+    <meta property="og:title" content="Stick Labs" />
+    <meta property="og:description" content="Tune your controller's sticks, curves and buttons. Settings are saved on the controller, so they work in every game." />
+    <meta property="og:image" content="./assets/icon.png" />
+    <link rel="icon" type="image/png" href="./assets/icon.png" />
+    <link rel="apple-touch-icon" href="./assets/icon.png" />
+    <link rel="preload" href="./assets/StickLabsDot.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="./site.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="./" aria-label="Stick Labs home">
+        <img src="./assets/icon.png" width="30" height="30" alt="" />
+        <span class="brand-word">STICK LABS</span>
+      </a>
+      <nav class="top-links" aria-label="Site">
+        <a href="#controllers">Controllers</a>
+        <a href="#features">Features</a>
+        <a href="./app/">Settings online</a>
+        <a class="btn btn-red btn-sm" href="https://github.com/Realkiyoshii/stick-labs/releases/latest" data-download>Download</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="led"></span>Free for Windows 10 and 11</p>
+          <h1>Your controller,<br /><span class="red">tuned exactly.</span></h1>
+          <p class="lead">Set deadzones, shape your aim curves and remap buttons. Settings are saved on the controller itself, so they work in every game.</p>
+          <div class="cta">
+            <a class="btn btn-red btn-lg" href="https://github.com/Realkiyoshii/stick-labs/releases/latest" data-download>
+              <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              Download now
+            </a>
+            <a class="btn btn-ghost btn-lg" href="./app/">Change settings online</a>
+          </div>
+          <p class="fine" id="dl-meta">Windows installer from GitHub Releases</p>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="panel">
+            <div class="gate" id="gate"></div>
+            <div class="readout">
+              <span class="ro-label">RIGHT STICK</span>
+              <span class="ro-value" id="ro-value">0.72</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="strip" aria-label="What Stick Labs does">
+        <div><b>Saved on the pad</b><span>No app needs to run while you play</span></div>
+        <div><b>8 controllers</b><span>One app, the same tools for every pad</span></div>
+        <div><b>Fair play</b><span>No macros, no recoil scripts</span></div>
+      </section>
+
+      <section id="controllers" class="block">
+        <h2 class="dot-title">SUPPORTED CONTROLLERS</h2>
+        <p class="sub">Plug in by USB and Stick Labs finds it. Every pad gets the same pages and the same tools.</p>
+        <ul class="pads">
+          <li><img src="./assets/pads/G7ProCE.webp" alt="" loading="lazy" /><span>GameSir G7 Pro 8K</span></li>
+          <li><img src="./assets/pads/T3CE.webp" alt="" loading="lazy" /><span>GameSir Tarantula 8K</span></li>
+          <li><img src="./assets/pads/XenoPro.webp" alt="" loading="lazy" /><span>LeadJoy Xeno Pro</span></li>
+          <li><img src="./assets/pads/SaberPlus.webp" alt="" loading="lazy" /><span>LeadJoy Saber Plus</span></li>
+          <li><img src="./assets/pads/HyperStrike.webp" alt="" loading="lazy" /><span>HyperStrike</span></li>
+          <li><img src="./assets/pads/Apex5.webp" alt="" loading="lazy" /><span>Flydigi Apex 5</span></li>
+          <li><img src="./assets/pads/VoidGenesis.webp" alt="" loading="lazy" /><span>Void GENESIS</span></li>
+          <li class="pad-new">
+            <img src="./assets/pads/ZdUltimateLegends.webp" alt="" loading="lazy" />
+            <span>ZD Ultimate Legends</span>
+            <small>Wired · sticks, curves, polling</small>
+            <em class="pad-tag">NEW IN 4.0</em>
+          </li>
+        </ul>
+      </section>
+
+      <section id="features" class="block">
+        <h2 class="dot-title">WHAT YOU CAN CHANGE</h2>
+        <div class="features">
+          <article><span class="num">01</span><h3>Sticks</h3><p>Pick where each stick starts reacting and where it reaches full speed.</p></article>
+          <article><span class="num">02</span><h3>Curves</h3><p>Shape how fast your aim moves. Start from a preset, then drag the points.</p></article>
+          <article><span class="num">03</span><h3>Buttons</h3><p>Give any button or trigger a new job, plus a Shift layer while you hold a button.</p></article>
+          <article><span class="num">04</span><h3>Calibration</h3><p>Teach the controller where the sticks rest and how far they reach.</p></article>
+          <article><span class="num">05</span><h3>Profiles</h3><p>Save, load and share whole setups so you can switch games in one click.</p></article>
+          <article><span class="num">06</span><h3>Stream overlay</h3><p>A free live controller overlay for OBS.</p></article>
+        </div>
+      </section>
+
+      <section class="block two-ways">
+        <a class="way way-main" href="https://github.com/Realkiyoshii/stick-labs/releases/latest" data-download>
+          <span class="way-tag">RECOMMENDED</span>
+          <h3>Windows app</h3>
+          <p>Everything in Stick Labs, with automatic updates.</p>
+          <span class="way-go">Download now →</span>
+        </a>
+        <a class="way" href="./app/">
+          <span class="way-tag">NO INSTALL</span>
+          <h3>Settings online</h3>
+          <p>Change your controller's settings right here in Chrome or Edge on a computer.</p>
+          <span class="way-go">Open in browser →</span>
+        </a>
+        <div class="way way-soon">
+          <span class="way-tag">COMING SOON</span>
+          <h3>Vortex</h3>
+          <p>The Stick Labs virtual controller. Not available yet.</p>
+        </div>
+      </section>
+
+      <section class="block note">
+        <h2 class="dot-title">INSTALL NOTE</h2>
+        <p>The installer isn't code-signed yet, so Windows SmartScreen may say it "protected your PC". Click <b>More info</b>, then <b>Run anyway</b>. Every release is published on <a href="https://github.com/Realkiyoshii/stick-labs/releases">GitHub</a>.</p>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <span>Made by RealKiyoshi</span>
+      <nav aria-label="Social">
+        <a href="https://www.youtube.com/@realkiyoshi" rel="noopener">YouTube</a>
+        <a href="https://x.com/realkiyoshii" rel="noopener">X</a>
+        <a class="kofi" href="https://ko-fi.com/realkiyoshii" rel="noopener">Donate</a>
+      </nav>
+    </footer>
+
+    <script src="./site.js" defer></script>
+  </body>
+</html>
